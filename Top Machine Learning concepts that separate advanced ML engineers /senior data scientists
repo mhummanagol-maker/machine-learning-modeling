@@ -11,6 +11,7 @@ No Free Lunch Theorem
 Train / validation / test leakage
 Inductive bias
 👉 Advanced ML engineers know why a model works, not just that it works.
+
 2️⃣ Loss Functions & Optimization (Critical Skill)
 Choosing correct loss functions
 Convex vs non-convex optimization
